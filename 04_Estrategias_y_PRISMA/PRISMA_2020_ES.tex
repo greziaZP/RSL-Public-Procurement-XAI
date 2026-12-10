@@ -1,0 +1,92 @@
+% Compile directly, or define \PRISMAEmbedded before \input in the manuscript.
+\ifdefined\PRISMAEmbedded
+  \let\PRISMAfinish\relax
+\else
+  \documentclass[tikz,border=4pt]{standalone}
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+  \usetikzlibrary{positioning,arrows.meta}
+  \def\PRISMAfinish{\end{document}}
+  \begin{document}
+\fi
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+ b/.style={draw,align=center,text width=51mm,minimum height=11mm,inner sep=3pt},
+ exclbox/.style={draw,align=left,text width=42mm,minimum height=11mm,inner sep=3pt},
+ h/.style={draw,fill=yellow!30,align=center,text width=103mm,minimum height=9mm,inner sep=3pt,font=\scriptsize\bfseries},
+ ar/.style={-{Stealth[length=2mm]}},
+ total/.style={draw,fill=blue!8,align=center,text width=77mm,minimum height=12mm,inner sep=3pt,font=\sffamily\scriptsize\bfseries}]
+\node[b] (rec) at (0mm,0mm) {Registros identificados ($n=366$):\\OpenAlex (219); Crossref (97);\\Consensus (50): consultas de tipo booleano y semánticas, y registros de búsqueda asociados.};
+\node[exclbox] (rem) at (55mm,0mm) {Registros retirados antes del cribado:\\Duplicados ($n=80$)};
+\node[b] (orec) at (112mm,0mm) {Registros identificados ($n=46$):\\Búsquedas web complementarias (32);\\fuentes de la tesis (2);\\Zotero/listas de referencias (8);\\búsquedas dirigidas web/DOI (4).\\Google / Google Scholar:\ sin conteos separados.};
+\node[b] (scr) at (0mm,-30mm) {Registros cribados\\Título ($n=286$); resumen ($n=196$)};
+\node[exclbox] (exc) at (55mm,-30mm) {Registros excluidos\\Título ($n=90$); resumen ($n=48$)};
+\node[b] (oscr) at (112mm,-30mm) {Registros cribados\\Título ($n=46$); resumen ($n=43$)};
+\node[exclbox] (osex) at (167mm,-30mm) {Registros excluidos\\Título ($n=3$); resumen ($n=6$)};
+\node[b] (sought) at (0mm,-48mm) {Informes buscados para recuperación\\($n=148$)};
+\node[exclbox] (notret) at (55mm,-48mm) {Informes no recuperados\\($n=48$)};
+\node[b] (osought) at (112mm,-48mm) {Informes buscados para recuperación\\($n=37$)};
+\node[exclbox] (onot) at (167mm,-48mm) {Informes no recuperados\\($n=11$)};
+\node[b] (elig) at (0mm,-70mm) {Informes evaluados para elegibilidad\\($n=100$)};
+\node[exclbox] (excr) at (55mm,-70mm) {Informes excluidos ($n=69$):\\Literatura gris/tipo no elegible (45)\\Preprint sin versión final (3)\\Estudio secundario o conceptual (7)\\Fuera del alcance (6)\\Solo datos simulados (2)\\Revista no acreditada (4)\\Sin DOI (1); capítulo de libro (1)};
+\node[b] (oelig) at (112mm,-70mm) {Informes evaluados para elegibilidad\\($n=26$)};
+\node[exclbox] (oexc) at (167mm,-70mm) {Informes excluidos ($n=7$):\\Literatura gris/tipo no elegible (4)\\Estudio secundario o conceptual (1)\\Sin DOI (2)};
+\node[b] (in1) at (0mm,-101mm) {Estudios incluidos por esta vía\\($n=31$)};
+\node[b] (in2) at (112mm,-101mm) {Estudios incluidos por esta vía\\($n=19$)};
+\node[total] (inc) at (56mm,-119mm) {Estudios incluidos en la revisión ($n=50$)\\Informes de estudios incluidos ($n=50$)};
+\node[h] (h1) at (25mm,23mm) {Identificación mediante herramientas de búsqueda bibliográfica};
+\node[h] (h2) at (137mm,23mm) {Identificación mediante otros métodos};
+\draw[ar] (rec) -- (rem);
+\draw[ar] (rec) -- (scr);
+\draw[ar] (scr) -- (exc);
+\draw[ar] (scr) -- (sought);
+\draw[ar] (sought) -- (notret);
+\draw[ar] (sought) -- (elig);
+\draw[ar] (elig) -- (excr);
+\draw[ar] (elig) -- (in1);
+\draw[ar] (orec) -- (oscr);
+\draw[ar] (oscr) -- (osex);
+\draw[ar] (oscr) -- (osought);
+\draw[ar] (osought) -- (onot);
+\draw[ar] (osought) -- (oelig);
+\draw[ar] (oelig) -- (oexc);
+\draw[ar] (oelig) -- (in2);
+\draw[ar] (in1.south) |- (inc.west);
+\draw[ar] (in2.south) |- (inc.east);
+\node[anchor=north west,align=left,draw=black!55,fill=black!2,text width=215mm,inner sep=4pt] (queries) at ([yshift=-4mm]current bounding box.south west) {
+\textbf{ESTRATEGIAS BOOLEANAS Y SEMÁNTICAS}\\[2pt]
+\textbf{B1. Scopus (estrategia de la captura; ejecución y conteo no verificados).}\\[2pt]
+\texttt{\detokenize{TITLE-ABS-KEY ( ( "public procurement" OR "government procurement" OR "public purchasing" OR "public contract*" ) AND ( corrupt* OR fraud* OR collus* OR anomal* ) AND ( "explainable AI" OR "XAI" OR "interpretable machine learning" OR "explainable artificial intelligence" OR "interpretable AI" OR "explainable analytics" ) )}}\\[2pt]
+\textbf{B2. Tipo Web of Science — Consensus, 03/11/2026 (6 resultados).}\\[2pt]
+\texttt{\detokenize{TS=( ("public procurement" OR "government procurement" OR "public purchasing") AND (corrupt* OR fraud* OR collus* OR anomal*) AND ("explainable AI" OR "XAI" OR "interpretable machine learning" OR "explainable artificial intelligence") )}}\\[2pt]
+\textbf{B3. Tipo PubMed — Consensus, 05/11/2026 (8 resultados; cadena de la matriz).}\\[2pt]
+\texttt{\detokenize{("public procurement"[Title/Abstract] OR "government procurement"[Title/Abstract] OR "health procurement"[Title/Abstract] OR "public purchasing"[Title/Abstract]) AND ("Fraud"[MeSH] OR "Crime"[MeSH] OR corrupt*[Title/Abstract] OR fraud*[Title/Abstract]) AND ("Artificial Intelligence"[MeSH] OR "Machine Learning"[MeSH] OR "explainable AI"[Title/Abstract] OR "XAI"[Title/Abstract])}}\\[2pt]
+\textbf{B4. Variante PubMed de la captura (ejecución y conteo no verificados).}\\[2pt]
+\texttt{\detokenize{( "public procurement"[Title/Abstract] OR "government purchasing"[Title/Abstract] OR "health procurement"[Title/Abstract] ) AND ( "Fraud"[MeSH] OR "Crime"[MeSH] OR corrupt*[Title/Abstract] OR fraud*[Title/Abstract] ) AND ( "Artificial Intelligence"[MeSH] OR "Machine Learning"[MeSH] OR "explainable AI"[Title/Abstract] OR "XAI"[Title/Abstract] )}}\\[2pt]
+\textbf{S1. Consulta semántica — Consensus, 05/11/2026 (15 resultados en tabla).}\\[2pt]
+\texttt{\detokenize{How is explainable artificial intelligence (XAI) or interpretable machine learning used to evaluate corruption risks, fraud, or anomalies in public procurement databases?}}\\[2pt]
+\textit{Filtros registrados: WoS, 2018--2024, artículos/revisiones; PubMed, últimos 10 años, abstract y humanos; semántica, Strict match, Synthesize answers, estudios observacionales o revisiones sistemáticas. Las cifras de Consensus no son conteos oficiales de WoS/PubMed.}};
+\node[anchor=north west,align=left,draw=black!55,fill=black!2,text width=215mm,inner sep=4pt] (apipanel) at ([yshift=-3mm]queries.south west) {
+\textbf{CONSULTAS API DOCUMENTADAS — 16/11/2026}\\[2pt]
+Cada fila se consultó en OpenAlex (OA) y Crossref (CR). OA: 60 filas por consulta; CR: 50 por consulta exitosa. CR00, CR04, CR05, CR08, CR09, CR10 y CR11: HTTP 429, sin páginas recuperadas. Estas son consultas por palabras clave, no cadenas booleanas.\\[3pt]
+\begin{minipage}[t]{104mm}\raggedright \textbf{OA00/CR00} bid rigging public procurement\\[1pt]
+\textbf{OA01/CR01} public procurement corruption risks\\[1pt]
+\textbf{OA02/CR02} public procurement collusion detection\\[1pt]
+\textbf{OA03/CR03} public procurement fraud detection machine learning\\[1pt]
+\textbf{OA04/CR04} political connections public procurement\\[1pt]
+\textbf{OA05/CR05} corrupción contratación pública Perú\\[1pt]
+\textbf{OA06/CR06} public procurement corruption red flags\end{minipage}\hfill\begin{minipage}[t]{104mm}\raggedright \textbf{OA07/CR07} procurement auctions collusion screening\\[1pt]
+\textbf{OA08/CR08} transparency public procurement open data\\[1pt]
+\textbf{OA09/CR09} public procurement government contracts Peru\\[1pt]
+\textbf{OA10/CR10} corruption infrastructure public works Peru\\[1pt]
+\textbf{OA11/CR11} favoritism public procurement\\[1pt]
+\textbf{OA12/CR12} cartel detection procurement auctions\\[1pt]
+\textbf{OA13/CR13} machine learning public procurement risk\end{minipage}};
+\node[anchor=north west,align=left,draw=black!55,fill=black!2,text width=215mm,inner sep=4pt] (webpanel) at ([yshift=-3mm]apipanel.south west) {
+\textbf{OTROS MÉTODOS — CONSULTAS Y RUTAS REGISTRADAS}\\[2pt]
+Ejemplos documentados (08/11/2026; Claude/web): \texttt{\detokenize{Peru SEACE public procurement corruption risk machine learning}}; \texttt{\detokenize{Fazekas Kocsis corruption risk indicators}}; \texttt{\detokenize{PLUS fraud detection public bids}}; \texttt{Peru corruption machine learning Contralor\'{i}a OBANT}; \texttt{\detokenize{OECD bid rigging EsSalud}}.\\[2pt]
+Exportación Consensus All cited papers (08/11/2026): 20 resultados con solapamientos. Google, Google Scholar, Zotero, listas de referencias y búsquedas por DOI: rutas complementarias reportadas. No se conoce el aporte separado de las revisiones previas ni de cada plataforma.};
+\node[anchor=north west,align=left,text width=215mm,inner sep=2pt] at ([yshift=-3mm]webpanel.south west) {\textbf{Nota de búsqueda:} Google y Google Scholar se reportaron como herramientas complementarias; sus resultados individuales no se distinguen en el registro conservado. También se reportaron Semantic Scholar, Perplexity y Deep Research, sin conteos atribuibles por separado. La búsqueda en listas de referencias se agrupa con Zotero; no consta el aporte de cada revisión previa. No se suman registros adicionales. El diagrama representa los 412 registros conservados, reclasificados por fuente registrada.};
+\end{tikzpicture}
+
+\PRISMAfinish

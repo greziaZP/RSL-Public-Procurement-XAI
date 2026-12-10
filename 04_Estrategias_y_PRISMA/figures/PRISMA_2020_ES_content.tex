@@ -1,0 +1,45 @@
+\begin{tikzpicture}[font=\sffamily\scriptsize,
+ b/.style={draw,align=center,text width=51mm,minimum height=11mm,inner sep=3pt},
+ exclbox/.style={draw,align=left,text width=42mm,minimum height=11mm,inner sep=3pt},
+ h/.style={draw,fill=yellow!30,align=center,text width=103mm,minimum height=9mm,inner sep=3pt,font=\scriptsize\bfseries},
+ ar/.style={-{Stealth[length=2mm]}},
+ total/.style={draw,fill=blue!8,align=center,text width=77mm,minimum height=12mm,inner sep=3pt,font=\sffamily\scriptsize\bfseries}]
+\node[b] (rec) at (0mm,0mm) {Registros identificados ($n=366$):\\OpenAlex (219); Crossref (97);\\Consensus (50): consultas de tipo booleano y semánticas, y registros de búsqueda asociados.};
+\node[exclbox] (rem) at (55mm,0mm) {Registros retirados antes del cribado:\\Duplicados ($n=80$)};
+\node[b] (orec) at (112mm,0mm) {Registros identificados ($n=46$):\\Búsquedas web complementarias (32);\\fuentes de la tesis (2);\\Zotero/listas de referencias (8);\\búsquedas dirigidas web/DOI (4).\\Google / Google Scholar:\ sin conteos separados.};
+\node[b] (scr) at (0mm,-30mm) {Registros cribados\\Título ($n=286$); resumen ($n=196$)};
+\node[exclbox] (exc) at (55mm,-30mm) {Registros excluidos\\Título ($n=90$); resumen ($n=48$)};
+\node[b] (oscr) at (112mm,-30mm) {Registros cribados\\Título ($n=46$); resumen ($n=43$)};
+\node[exclbox] (osex) at (167mm,-30mm) {Registros excluidos\\Título ($n=3$); resumen ($n=6$)};
+\node[b] (sought) at (0mm,-48mm) {Informes buscados para recuperación\\($n=148$)};
+\node[exclbox] (notret) at (55mm,-48mm) {Informes no recuperados\\($n=48$)};
+\node[b] (osought) at (112mm,-48mm) {Informes buscados para recuperación\\($n=37$)};
+\node[exclbox] (onot) at (167mm,-48mm) {Informes no recuperados\\($n=11$)};
+\node[b] (elig) at (0mm,-70mm) {Informes evaluados para elegibilidad\\($n=100$)};
+\node[exclbox] (excr) at (55mm,-70mm) {Informes excluidos ($n=69$):\\Literatura gris/tipo no elegible (45)\\Preprint sin versión final (3)\\Estudio secundario o conceptual (7)\\Fuera del alcance (6)\\Solo datos simulados (2)\\Revista no acreditada (4)\\Sin DOI (1); capítulo de libro (1)};
+\node[b] (oelig) at (112mm,-70mm) {Informes evaluados para elegibilidad\\($n=26$)};
+\node[exclbox] (oexc) at (167mm,-70mm) {Informes excluidos ($n=7$):\\Literatura gris/tipo no elegible (4)\\Estudio secundario o conceptual (1)\\Sin DOI (2)};
+\node[b] (in1) at (0mm,-101mm) {Estudios incluidos por esta vía\\($n=31$)};
+\node[b] (in2) at (112mm,-101mm) {Estudios incluidos por esta vía\\($n=19$)};
+\node[total] (inc) at (56mm,-119mm) {Estudios incluidos en la revisión ($n=50$)\\Informes de estudios incluidos ($n=50$)};
+\node[h] (h1) at (25mm,23mm) {Identificación mediante herramientas de búsqueda bibliográfica};
+\node[h] (h2) at (137mm,23mm) {Identificación mediante otros métodos};
+\draw[ar] (rec) -- (rem);
+\draw[ar] (rec) -- (scr);
+\draw[ar] (scr) -- (exc);
+\draw[ar] (scr) -- (sought);
+\draw[ar] (sought) -- (notret);
+\draw[ar] (sought) -- (elig);
+\draw[ar] (elig) -- (excr);
+\draw[ar] (elig) -- (in1);
+\draw[ar] (orec) -- (oscr);
+\draw[ar] (oscr) -- (osex);
+\draw[ar] (oscr) -- (osought);
+\draw[ar] (osought) -- (onot);
+\draw[ar] (osought) -- (oelig);
+\draw[ar] (oelig) -- (oexc);
+\draw[ar] (oelig) -- (in2);
+\draw[ar] (in1.south) |- (inc.west);
+\draw[ar] (in2.south) |- (inc.east);
+\node[anchor=north west,align=left,text width=215mm,inner sep=2pt] at ([yshift=-3mm]current bounding box.south west) {\textbf{Nota:} Los conteos corresponden al registro conservado, reclasificado por fuente. Google y Google Scholar se reportaron como métodos complementarios, sin cifras separadas. Las estrategias de búsqueda y sus limitaciones se detallan en el anexo.};
+\end{tikzpicture}

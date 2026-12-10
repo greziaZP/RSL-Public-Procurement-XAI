@@ -1,0 +1,54 @@
+# Catálogo de estudios incluidos
+
+Estado según inventario del 7 de diciembre de 2026. Un PDF localizado no equivale a validación científica ni permiso de redistribución.
+
+- **2** — Explainable anomaly detection for procurement fraud identification—lessons from practical deployments — [DOI](https://doi.org/10.1111/itor.12968) — PDF localizado
+- **4** — Pattern Mining for Anomaly Detection in Graphs: Application to Fraud in Public Procurement — [DOI](https://doi.org/10.1007/978-3-031-43427-3_5) — PDF localizado
+- **5** — Enhancing Transparency through Explainable Artificial Intelligence: An Exploratory Analysis on a Collusion and Corruption Scenario in Digital Government — [DOI](https://doi.org/10.1145/3657054.3657274) — PDF localizado
+- **31** — Preventing rather than punishing: An early warning model of malfeasance in public procurement — [DOI](https://doi.org/10.1016/j.ijforecast.2020.06.006) — PDF pendiente
+- **32** — Corruption red flags in public procurement: New evidence from Italian calls for tenders — [DOI](https://doi.org/10.1140/epjds/s13688-022-00325-x) — PDF localizado
+- **33** — Uncovering high-level corruption: Cross-national objective corruption risk indicators using public procurement data — [DOI](https://doi.org/10.1017/s0007123417000461) — PDF localizado
+- **34** — A decision support system for fraud detection in public procurement — [DOI](https://doi.org/10.1111/itor.12811) — PDF localizado
+- **37** — Principio de competencia y el delito de colusión en la contratación pública de un gobierno local del Perú — [DOI](https://doi.org/10.17561/rej.n25.9180) — PDF pendiente
+- **40** — Detección temprana de corrupción en contrataciones públicas: un análisis de patrones en el Perú utilizando inteligencia artificial — [DOI](https://doi.org/10.53641/8s7wtm63) — PDF localizado
+- **42** — VigIA: prioritizing public procurement oversight with machine learning models and risk indices — [DOI](https://doi.org/10.1017/dap.2024.83) — PDF localizado
+- **43** — Collusion detection in public procurement auctions with machine learning algorithms — [DOI](https://doi.org/10.1016/j.autcon.2021.104047) — PDF pendiente
+- **44** — Ghosts in the Machine: How Big Data Analytics Can Be Used to Strengthen Online Public Procurement Accountability — [DOI](https://doi.org/10.3390/su16093698) — PDF pendiente
+- **46** — AI-based decision support system for public procurement — [DOI](https://doi.org/10.1016/j.is.2023.102284) — PDF pendiente
+- **47** — Data Quality Barriers for Transparency in Public Procurement — [DOI](https://doi.org/10.3390/info13020099) — PDF localizado
+- **49** — Data Mining to Identify Anomalies in Public Procurement Rating Parameters — [DOI](https://doi.org/10.3390/electronics10222873) — PDF localizado
+- **51** — Unfairness in AI Anti-Corruption Tools: Main Drivers and Consequences — [DOI](https://doi.org/10.1007/s11023-024-09688-8) — PDF localizado
+- **54** — Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach — [DOI](https://doi.org/10.18653/v1/2020.findings-emnlp.143) — PDF localizado
+- **55** — Detecting Fraud in Public Procurement: A GMM-Based Approach to Analyzing Tender Data — [DOI](https://doi.org/10.5753/sbbd.2024.240649) — PDF localizado
+- **57** — Detection of anomalous proposals in governmental bidding processes: A machine learning-based approach — [DOI](https://doi.org/10.5753/wcge.2024.2888) — PDF localizado
+- **60** — Characterization of the firm–firm public procurement co-bidding network from the State of Ceará (Brazil) municipalities — [DOI](https://doi.org/10.1007/s41109-021-00418-y) — PDF localizado
+- **61** — Graph Data Mining for Detecting Collusions in Bidding Processes: A Case Study — [DOI](https://doi.org/10.5753/sbbd_estendido.2024.243717) — PDF localizado
+- **62** — Corruption in public procurement: Finding the right indicators — [DOI](https://doi.org/10.1007/s10610-016-9312-3) — PDF localizado
+- **65** — An objective corruption risk index using public procurement data — [DOI](https://doi.org/10.1007/s10610-016-9308-z) — PDF localizado
+- **68** — Public tenders, complaints, machine learning and recommender systems: a case study in public administration — [DOI](https://doi.org/10.1016/j.clsr.2023.105887) — PDF pendiente
+- **69** — Explainable AI and fuzzy linguistic interpretation for enhanced transparency in public procurement: Analyzing EU tender awards — [DOI](https://doi.org/10.3390/math13132215) — PDF localizado
+- **71** — Grand corruption and government change: an analysis of partisan favoritism in public procurement — [DOI](https://doi.org/10.1007/s10610-019-09416-4) — PDF localizado
+- **77** — A Data Mining Approach to Detecting Bias and Favoritism in Public Procurement — [DOI](https://doi.org/10.32604/iasc.2023.035367) — PDF pendiente
+- **86** — Machine learning with screens for detecting bid-rigging cartels — [DOI](https://doi.org/10.1016/j.ijindorg.2019.04.002) — PDF pendiente
+- **87** — Detecting bid-rigging coalitions in different countries and auction formats — [DOI](https://doi.org/10.1016/j.irle.2021.106016) — PDF pendiente
+- **88** — A Machine Learning Approach for Flagging Incomplete Bid-Rigging Cartels — [DOI](https://doi.org/10.1007/s10614-022-10315-w) — PDF localizado
+- **89** — Public procurement cartels: A large-sample testing of screens using machine learning — [DOI](https://doi.org/10.1016/j.ijindorg.2025.103228) — PDF pendiente
+- **90** — Flagging cartel participants with deep learning based on convolutional neural networks — [DOI](https://doi.org/10.1016/j.ijindorg.2023.102946) — PDF pendiente
+- **91** — FOPPA: an open database of French public procurement award notices from 2010–2020 — [DOI](https://doi.org/10.1038/s41597-023-02213-z) — PDF localizado
+- **101** — Corruption and the Network Structure of Public Contracting Markets across Government Change — [DOI](https://doi.org/10.17645/pag.v8i2.2707) — PDF localizado
+- **108** — Screening for bid rigging—does it work? — [DOI](https://doi.org/10.1093/joclec/nhy006) — PDF pendiente
+- **113** — Improving Public Procurement Collusion Detection With Graph-based Machine Learning Methodologies — [DOI](https://doi.org/10.5753/eramiars.2025.16657) — PDF localizado
+- **143** — Enhancing transparency in public procurement: A data-driven analytics approach — [DOI](https://doi.org/10.1016/j.is.2024.102430) — PDF pendiente
+- **190** — A network approach to cartel detection in public auction markets — [DOI](https://doi.org/10.1038/s41598-019-47198-1) — PDF localizado
+- **218** — The collusion detection in public procurements – selected methods applied for the road construction industry in Poland — [DOI](https://doi.org/10.1051/matecconf/201821904002) — PDF localizado
+- **233** — Explainable Prediction of Supplier Sanction Risk in Public Procurement: Comparing Random Forest and XGBoost under Forward Temporal Validation — [DOI](https://doi.org/10.58496/bjml/2026/016) — PDF localizado
+- **235** — Detecting Bid-Rigging in Public Procurement. A Cluster Analysis Approach — [DOI](https://doi.org/10.3390/admsci11010013) — PDF localizado
+- **252** — Cartel detection in public procurement – Evaluation of five econometric methods — [DOI](https://doi.org/10.1108/jopp-03-2024-0028) — PDF pendiente
+- **321** — Public Procurement's Long COVID: Emergency Responses and Shifting Corruption Risks in Europe — [DOI](https://doi.org/10.1111/rego.70177) — PDF localizado
+- **381** — Comparative Analysis of Ensemble Machine Learning Models for Risk-Oriented Monitoring of Military Procurement — [DOI](https://doi.org/10.3390/jrfm19030170) — PDF localizado
+- **382** — Bid-rigging in public procurement: Cartel strategies and bidding patterns — [DOI](https://doi.org/10.1007/s10611-024-10142-0) — PDF localizado
+- **C01** — Detección de indicios de riesgo en contrataciones municipales mediante analítica de datos: un enfoque exploratorio — [DOI](https://doi.org/10.69850/rimi.vi3.297) — PDF pendiente
+- **C06** — Learning from sanctioned government suppliers: a machine learning and network science approach to detecting fraud and corruption in Mexico — [DOI](https://doi.org/10.1038/s41598-026-48873-w) — PDF localizado
+- **C08** — Trustworthy AI in public administration: The PRO-Trust pipeline for ethical fraud detection in public procurement — [DOI](https://doi.org/10.1016/j.giq.2026.102157) — PDF pendiente
+- **C09** — Towards Intelligent Fiscal Auditing: Integrating Network Analytics and Predictive Systems for Proactive Risk Detection — [DOI](https://doi.org/10.3390/asi9060111) — PDF localizado
+- **C10** — Global Contract-level Public Procurement Dataset — [DOI](https://doi.org/10.1016/j.dib.2024.110412) — PDF pendiente

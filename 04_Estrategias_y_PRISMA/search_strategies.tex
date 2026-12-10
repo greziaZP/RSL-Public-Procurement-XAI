@@ -1,0 +1,79 @@
+\section{Documented search strategies}\label{app:search}
+
+\small
+
+The strategies below distinguish recorded executions from candidate strings for which direct execution cannot be established. Individual yields overlap and must not be added to the retained register totals. The full original logs for every platform are not available.
+
+\subsection*{Scopus syntax (documented candidate strategy; direct execution and yield unverified)}
+
+{\raggedright\ttfamily\detokenize{TITLE-ABS-KEY ( ( "public procurement" OR "government procurement" OR "public purchasing" OR "public contract*" ) AND ( corrupt* OR fraud* OR collus* OR anomal* ) AND ( "explainable AI" OR "XAI" OR "interpretable machine learning" OR "explainable artificial intelligence" OR "interpretable AI" OR "explainable analytics" ) )}\par}
+
+\subsection*{Consensus: Web of Science-style Boolean query (3 November 2026; 6 results returned)}
+
+{\raggedright\ttfamily\detokenize{TS=( ("public procurement" OR "government procurement" OR "public purchasing") AND (corrupt* OR fraud* OR collus* OR anomal*) AND ("explainable AI" OR "XAI" OR "interpretable machine learning" OR "explainable artificial intelligence") )}\par}
+
+\subsection*{Consensus: PubMed-style Boolean query (5 November 2026; 8 results returned)}
+
+{\raggedright\ttfamily\detokenize{("public procurement"[Title/Abstract] OR "government procurement"[Title/Abstract] OR "health procurement"[Title/Abstract] OR "public purchasing"[Title/Abstract]) AND ("Fraud"[MeSH] OR "Crime"[MeSH] OR corrupt*[Title/Abstract] OR fraud*[Title/Abstract]) AND ("Artificial Intelligence"[MeSH] OR "Machine Learning"[MeSH] OR "explainable AI"[Title/Abstract] OR "XAI"[Title/Abstract])}\par}
+
+\subsection*{PubMed variant from the supplied search-strategy record (execution and yield unverified)}
+
+{\raggedright\ttfamily\detokenize{( "public procurement"[Title/Abstract] OR "government purchasing"[Title/Abstract] OR "health procurement"[Title/Abstract] ) AND ( "Fraud"[MeSH] OR "Crime"[MeSH] OR corrupt*[Title/Abstract] OR fraud*[Title/Abstract] ) AND ( "Artificial Intelligence"[MeSH] OR "Machine Learning"[MeSH] OR "explainable AI"[Title/Abstract] OR "XAI"[Title/Abstract] )}\par}
+
+\subsection*{Consensus: semantic query (5 November 2026; 15 retained in the results table; 16 references reported, one out of scope)}
+
+{\raggedright\ttfamily\detokenize{How is explainable artificial intelligence (XAI) or interpretable machine learning used to evaluate corruption risks, fraud, or anomalies in public procurement databases?}\par}
+
+\paragraph{Recorded filters.} Web of Science style: 2018--2024, article/review, computer science/data analysis; PubMed style: abstracts, humans, last 10 years, health procurement focus; semantic search: Synthesize answers, Strict match, observational studies or systematic reviews. The counts are Consensus outputs, not official database counts.
+
+\subsection*{API keyword queries (16 November 2026)}
+
+OpenAlex used the \texttt{search} parameter with \texttt{per\_page=60}; Crossref used \texttt{query.bibliographic} with \texttt{rows=50}. The log documents 14 OpenAlex queries and 14 Crossref attempts, of which seven returned HTTP 429. The first page was retrieved by relevance; a technical preselection by type, year and title preceded alternating sampling into the earlier 400-record register. The API log records 840 OpenAlex and 350 Crossref returned rows, including repetitions and records not retained; these are not additional records in Figure~\ref{fig:prisma}.
+
+\begin{center}\begin{tabular}{@{}p{.15\textwidth}p{.57\textwidth}p{.20\textwidth}@{}}\toprule Code & Exact keyword query & Crossref status\\\midrule
+
+OA00/CR00 & bid rigging public procurement & HTTP 429\\
+
+OA01/CR01 & public procurement corruption risks & 50 rows\\
+
+OA02/CR02 & public procurement collusion detection & 50 rows\\
+
+OA03/CR03 & public procurement fraud detection machine learning & 50 rows\\
+
+OA04/CR04 & political connections public procurement & HTTP 429\\
+
+OA05/CR05 & corrupción contratación pública Perú & HTTP 429\\
+
+OA06/CR06 & public procurement corruption red flags & 50 rows\\
+
+OA07/CR07 & procurement auctions collusion screening & 50 rows\\
+
+OA08/CR08 & transparency public procurement open data & HTTP 429\\
+
+OA09/CR09 & public procurement government contracts Peru & HTTP 429\\
+
+OA10/CR10 & corruption infrastructure public works Peru & HTTP 429\\
+
+OA11/CR11 & favoritism public procurement & HTTP 429\\
+
+OA12/CR12 & cartel detection procurement auctions & 50 rows\\
+
+OA13/CR13 & machine learning public procurement risk & 50 rows\\
+
+\bottomrule\end{tabular}\end{center}
+
+\subsection*{Complementary methods}
+
+On 8 November 2026 the Consensus All cited papers export returned 20 overlapping references. The same date, documented examples of web searches assisted by Claude include:
+
+\noindent\texttt{Peru SEACE public procurement corruption risk machine learning}\par
+
+\noindent\texttt{Fazekas Kocsis corruption risk indicators}\par
+
+\noindent\texttt{PLUS fraud detection public bids}\par
+
+\noindent\texttt{Peru corruption machine learning Contraloría OBANT}\par
+
+\noindent\texttt{OECD bid rigging EsSalud}\par
+
+Google and Google Scholar were reported as complementary routes, alongside targeted DOI searches, Zotero and reference lists. Semantic Scholar, Perplexity and Deep Research were also reported as tools. Separate exact strings, dates and yields are not available for all of these routes. The contribution of individual earlier reviews to reference-list searching cannot be established; no extra records are counted.

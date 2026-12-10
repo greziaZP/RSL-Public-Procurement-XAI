@@ -1,0 +1,967 @@
+TY  - JOUR
+AU  - Westerski, A.
+AU  - Kanagasabai, R.
+AU  - Shaham, E.
+AU  - Narayanan, A.
+AU  - Wong, J.
+AU  - Singh, M.
+TI  - Explainable anomaly detection for procurement fraud identification—lessons from practical deployments
+PY  - 2021
+JO  - International Transactions in Operational Research
+VL  - 28
+IS  - 6
+SP  - 3276
+EP  - 3302
+DO  - 10.1111/itor.12968
+UR  - https://doi.org/10.1111/itor.12968
+N1  - Estudio incluido (RSL) | clave BibTeX: westerski2021 | ID matriz: 2
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Potin, L.
+AU  - Figueiredo, R.
+AU  - Labatut, V.
+AU  - Largeron, C.
+TI  - Pattern Mining for Anomaly Detection in Graphs: Application to Fraud in Public Procurement
+PY  - 2023
+T2  - Machine Learning and Knowledge Discovery in Databases: Applied Data Science and Demo Track (Lecture Notes in Computer Science)
+SP  - 69
+EP  - 87
+DO  - 10.1007/978-3-031-43427-3_5
+UR  - https://doi.org/10.1007/978-3-031-43427-3_5
+N1  - Estudio incluido (RSL) | clave BibTeX: potin2023a | ID matriz: 4
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Sampaio, I. G. B.
+AU  - Fontes, S. S. B.
+AU  - Andrade, E. O.
+AU  - Bernardini, F.
+AU  - Viterbo, J.
+TI  - Enhancing Transparency through Explainable Artificial Intelligence: An Exploratory Analysis on a Collusion and Corruption Scenario in Digital Government
+PY  - 2024
+T2  - Proceedings of the 25th Annual International Conference on Digital Government Research
+SP  - 52
+EP  - 62
+DO  - 10.1145/3657054.3657274
+UR  - https://doi.org/10.1145/3657054.3657274
+N1  - Estudio incluido (RSL) | clave BibTeX: sampaio2024 | ID matriz: 5
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Gallego, J.
+AU  - Rivero, G.
+AU  - Martínez, J.
+TI  - Preventing rather than punishing: An early warning model of malfeasance in public procurement
+PY  - 2021
+JO  - International Journal of Forecasting
+VL  - 37
+IS  - 1
+SP  - 360
+EP  - 377
+DO  - 10.1016/j.ijforecast.2020.06.006
+UR  - https://doi.org/10.1016/j.ijforecast.2020.06.006
+N1  - Estudio incluido (RSL) | clave BibTeX: gallego2021 | ID matriz: 31
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Decarolis, F.
+AU  - Giorgiantonio, C.
+TI  - Corruption red flags in public procurement: New evidence from Italian calls for tenders
+PY  - 2022
+JO  - EPJ Data Science
+VL  - 11
+SP  - 16
+DO  - 10.1140/epjds/s13688-022-00325-x
+UR  - https://doi.org/10.1140/epjds/s13688-022-00325-x
+N1  - Estudio incluido (RSL) | clave BibTeX: decarolis2022 | ID matriz: 32
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Fazekas, M.
+AU  - Kocsis, G.
+TI  - Uncovering high-level corruption: Cross-national objective corruption risk indicators using public procurement data
+PY  - 2020
+JO  - British Journal of Political Science
+VL  - 50
+IS  - 1
+SP  - 155
+EP  - 164
+DO  - 10.1017/S0007123417000461
+UR  - https://doi.org/10.1017/S0007123417000461
+N1  - Estudio incluido (RSL) | clave BibTeX: fazekas2020a | ID matriz: 33
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Velasco, R. B.
+AU  - Carpanese, I.
+AU  - Interian, R.
+AU  - Paulo Neto, O. C. G.
+AU  - Ribeiro, C. C.
+TI  - A decision support system for fraud detection in public procurement
+PY  - 2021
+JO  - International Transactions in Operational Research
+VL  - 28
+IS  - 1
+SP  - 27
+EP  - 47
+DO  - 10.1111/itor.12811
+UR  - https://doi.org/10.1111/itor.12811
+N1  - Estudio incluido (RSL) | clave BibTeX: velasco2021 | ID matriz: 34
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Palomino Flores, H.
+TI  - Principio de competencia y el delito de colusión en la contratación pública de un gobierno local del Perú
+PY  - 2025
+JO  - Revista de Estudios Jurídicos (Segunda Época)
+IS  - 25
+SP  - e9180
+DO  - 10.17561/rej.n25.9180
+UR  - https://doi.org/10.17561/rej.n25.9180
+N1  - Estudio incluido (RSL) | clave BibTeX: palomino2025 | ID matriz: 37
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Llave Angulo, I. L.
+TI  - Detección temprana de corrupción en contrataciones públicas: un análisis de patrones en el Perú utilizando inteligencia artificial
+PY  - 2025
+JO  - La Junta. Revista de Innovación e Investigación Contable
+VL  - 8
+IS  - 2
+SP  - 129
+EP  - 154
+DO  - 10.53641/8s7wtm63
+UR  - https://doi.org/10.53641/8s7wtm63
+N1  - Estudio incluido (RSL) | clave BibTeX: llave2025 | ID matriz: 40
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Salazar, A.
+AU  - Pérez, J. F.
+AU  - Gallego, J.
+TI  - VigIA: prioritizing public procurement oversight with machine learning models and risk indices
+PY  - 2024
+JO  - Data & Policy
+VL  - 6
+SP  - e75
+DO  - 10.1017/dap.2024.83
+UR  - https://doi.org/10.1017/dap.2024.83
+N1  - Estudio incluido (RSL) | clave BibTeX: salazar2024 | ID matriz: 42
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - García Rodríguez, M. J.
+AU  - Rodríguez-Montequín, V.
+AU  - Ballesteros-Pérez, P.
+AU  - Love, P. E. D.
+AU  - Signor, R.
+TI  - Collusion detection in public procurement auctions with machine learning algorithms
+PY  - 2022
+JO  - Automation in Construction
+VL  - 133
+SP  - 104047
+DO  - 10.1016/j.autcon.2021.104047
+UR  - https://doi.org/10.1016/j.autcon.2021.104047
+N1  - Estudio incluido (RSL) | clave BibTeX: garcia2022 | ID matriz: 43
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Sanda, M.-R.
+AU  - Siminică, M.-I.
+AU  - Avram, C.-D.
+AU  - Popescu, L.
+TI  - Ghosts in the Machine: How Big Data Analytics Can Be Used to Strengthen Online Public Procurement Accountability
+PY  - 2024
+JO  - Sustainability
+VL  - 16
+IS  - 9
+SP  - 3698
+DO  - 10.3390/su16093698
+UR  - https://doi.org/10.3390/su16093698
+N1  - Estudio incluido (RSL) | clave BibTeX: sanda2024 | ID matriz: 44
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Siciliani, L.
+AU  - Taccardi, V.
+AU  - Basile, P.
+AU  - Di Ciano, M.
+AU  - Lops, P.
+TI  - AI-based decision support system for public procurement
+PY  - 2023
+JO  - Information Systems
+VL  - 119
+SP  - 102284
+DO  - 10.1016/j.is.2023.102284
+UR  - https://doi.org/10.1016/j.is.2023.102284
+N1  - Estudio incluido (RSL) | clave BibTeX: siciliani2023 | ID matriz: 46
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Soylu, A.
+AU  - Corcho, Ó.
+AU  - Elvesæter, B.
+AU  - Badenes-Olmedo, C.
+AU  - Yedro-Martínez, F.
+AU  - Kovacic, M.
+AU  - Posinkovic, M.
+AU  - Medvešček, M.
+AU  - Makgill, I.
+AU  - Taggart, C.
+AU  - Simperl, E.
+AU  - Lech, T. C.
+AU  - Roman, D.
+TI  - Data Quality Barriers for Transparency in Public Procurement
+PY  - 2022
+JO  - Information
+VL  - 13
+IS  - 2
+SP  - 99
+DO  - 10.3390/info13020099
+UR  - https://doi.org/10.3390/info13020099
+N1  - Estudio incluido (RSL) | clave BibTeX: soylu2022 | ID matriz: 47
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Torres-Berru, Y.
+AU  - López Batista, V. F.
+TI  - Data Mining to Identify Anomalies in Public Procurement Rating Parameters
+PY  - 2021
+JO  - Electronics
+VL  - 10
+IS  - 22
+SP  - 2873
+DO  - 10.3390/electronics10222873
+UR  - https://doi.org/10.3390/electronics10222873
+N1  - Estudio incluido (RSL) | clave BibTeX: torresberru2021 | ID matriz: 49
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Odilla, F.
+TI  - Unfairness in AI Anti-Corruption Tools: Main Drivers and Consequences
+PY  - 2024
+JO  - Minds and Machines
+VL  - 34
+SP  - 28
+DO  - 10.1007/s11023-024-09688-8
+UR  - https://doi.org/10.1007/s11023-024-09688-8
+N1  - Estudio incluido (RSL) | clave BibTeX: odilla2024 | ID matriz: 51
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Lima, M.
+AU  - Silva, R.
+AU  - Lopes de Souza Mendes, F.
+AU  - de Carvalho, L. R.
+AU  - Araujo, A.
+AU  - de Barros Vidal, F.
+TI  - Inferring about fraudulent collusion risk on Brazilian public works contracts in official texts using a Bi-LSTM approach
+PY  - 2020
+T2  - Findings of the Association for Computational Linguistics: EMNLP 2020
+SP  - 1580
+EP  - 1588
+DO  - 10.18653/v1/2020.findings-emnlp.143
+UR  - https://doi.org/10.18653/v1/2020.findings-emnlp.143
+N1  - Estudio incluido (RSL) | clave BibTeX: lima2020 | ID matriz: 54
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Schmitz, F. A.
+AU  - Ferrão, L.
+AU  - Santos, M. M. dos
+AU  - Castro, M.
+AU  - Carvalho, J. T.
+TI  - Detecting Fraud in Public Procurement: A GMM-Based Approach to Analyzing Tender Data
+PY  - 2024
+T2  - Proceedings of the 39th Brazilian Symposium on Databases (SBBD 2024)
+SP  - 207
+EP  - 219
+DO  - 10.5753/sbbd.2024.240649
+UR  - https://doi.org/10.5753/sbbd.2024.240649
+N1  - Estudio incluido (RSL) | clave BibTeX: schmitz2024 | ID matriz: 55
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Araújo, H. R. F.
+AU  - Leite, P. F.
+AU  - Honório, J. J. C. M.
+AU  - Souza, I. M. L.
+AU  - Albuquerque, D. W.
+AU  - Santos, D. F. S.
+TI  - Detection of anomalous proposals in governmental bidding processes: A machine learning-based approach
+PY  - 2024
+T2  - Anais do XII Workshop de Computação Aplicada em Governo Eletrônico (WCGE 2024)
+SP  - 121
+EP  - 132
+DO  - 10.5753/wcge.2024.2888
+UR  - https://doi.org/10.5753/wcge.2024.2888
+N1  - Estudio incluido (RSL) | clave BibTeX: araujo2024 | ID matriz: 57
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Lyra, M. S.
+AU  - Curado, A.
+AU  - Damásio, B.
+AU  - Bação, F.
+AU  - Pinheiro, F. L.
+TI  - Characterization of the firm–firm public procurement co-bidding network from the State of Ceará (Brazil) municipalities
+PY  - 2021
+JO  - Applied Network Science
+VL  - 6
+SP  - 77
+DO  - 10.1007/s41109-021-00418-y
+UR  - https://doi.org/10.1007/s41109-021-00418-y
+N1  - Estudio incluido (RSL) | clave BibTeX: lyra2021 | ID matriz: 60
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Victor, A. O.
+AU  - Sales, L. A. M.
+AU  - Moreira, R. S.
+AU  - de Moraes, C. E. C.
+AU  - Lima, L. G.
+AU  - Rocha, J. F.
+AU  - Contursi, B. S. N.
+AU  - Meirelles, T.
+TI  - Graph Data Mining for Detecting Collusions in Bidding Processes: A Case Study
+PY  - 2024
+T2  - Anais Estendidos do XXXIX Simpósio Brasileiro de Banco de Dados (SBBD 2024)
+SP  - 232
+EP  - 237
+DO  - 10.5753/sbbd_estendido.2024.243717
+UR  - https://doi.org/10.5753/sbbd_estendido.2024.243717
+N1  - Estudio incluido (RSL) | clave BibTeX: victor2024 | ID matriz: 61
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Ferwerda, J.
+AU  - Deleanu, I.
+AU  - Unger, B.
+TI  - Corruption in public procurement: Finding the right indicators
+PY  - 2017
+JO  - European Journal on Criminal Policy and Research
+VL  - 23
+IS  - 2
+SP  - 245
+EP  - 267
+DO  - 10.1007/s10610-016-9312-3
+UR  - https://doi.org/10.1007/s10610-016-9312-3
+N1  - Estudio incluido (RSL) | clave BibTeX: ferwerda2017 | ID matriz: 62
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Fazekas, M.
+AU  - Tóth, I. J.
+AU  - King, L. P.
+TI  - An objective corruption risk index using public procurement data
+PY  - 2016
+JO  - European Journal on Criminal Policy and Research
+VL  - 22
+IS  - 3
+SP  - 369
+EP  - 397
+DO  - 10.1007/s10610-016-9308-z
+UR  - https://doi.org/10.1007/s10610-016-9308-z
+N1  - Estudio incluido (RSL) | clave BibTeX: fazekas2016 | ID matriz: 65
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Nai, R.
+AU  - Meo, R.
+AU  - Morina, G.
+AU  - Pasteris, P.
+TI  - Public tenders, complaints, machine learning and recommender systems: a case study in public administration
+PY  - 2023
+JO  - Computer Law & Security Review
+VL  - 51
+SP  - 105887
+DO  - 10.1016/j.clsr.2023.105887
+UR  - https://doi.org/10.1016/j.clsr.2023.105887
+N1  - Estudio incluido (RSL) | clave BibTeX: nai2023 | ID matriz: 68
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Cernăzanu-Glăvan, C.
+AU  - Bulzan, A.-Ș.
+TI  - Explainable AI and fuzzy linguistic interpretation for enhanced transparency in public procurement: Analyzing EU tender awards
+PY  - 2025
+JO  - Mathematics
+VL  - 13
+IS  - 13
+SP  - 2215
+DO  - 10.3390/math13132215
+UR  - https://doi.org/10.3390/math13132215
+N1  - Estudio incluido (RSL) | clave BibTeX: cernazanuglavan2025 | ID matriz: 69
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Dávid-Barrett, E.
+AU  - Fazekas, M.
+TI  - Grand corruption and government change: an analysis of partisan favoritism in public procurement
+PY  - 2020
+JO  - European Journal on Criminal Policy and Research
+VL  - 26
+SP  - 411
+EP  - 430
+DO  - 10.1007/s10610-019-09416-4
+UR  - https://doi.org/10.1007/s10610-019-09416-4
+N1  - Estudio incluido (RSL) | clave BibTeX: davidbarrett2020 | ID matriz: 71
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Torres-Berru, Y.
+AU  - Lopez-Batista, V. F.
+AU  - Conde Zhingre, L.
+TI  - A Data Mining Approach to Detecting Bias and Favoritism in Public Procurement
+PY  - 2023
+JO  - Intelligent Automation & Soft Computing
+VL  - 36
+IS  - 3
+SP  - 3501
+EP  - 3516
+DO  - 10.32604/iasc.2023.035367
+UR  - https://doi.org/10.32604/iasc.2023.035367
+N1  - Estudio incluido (RSL) | clave BibTeX: torresberru2023 | ID matriz: 77
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Huber, M.
+AU  - Imhof, D.
+TI  - Machine learning with screens for detecting bid-rigging cartels
+PY  - 2019
+JO  - International Journal of Industrial Organization
+VL  - 65
+SP  - 277
+EP  - 301
+DO  - 10.1016/j.ijindorg.2019.04.002
+UR  - https://doi.org/10.1016/j.ijindorg.2019.04.002
+N1  - Estudio incluido (RSL) | clave BibTeX: huber2019 | ID matriz: 86
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Imhof, D.
+AU  - Wallimann, H.
+TI  - Detecting bid-rigging coalitions in different countries and auction formats
+PY  - 2021
+JO  - International Review of Law and Economics
+VL  - 68
+SP  - 106016
+DO  - 10.1016/j.irle.2021.106016
+UR  - https://doi.org/10.1016/j.irle.2021.106016
+N1  - Estudio incluido (RSL) | clave BibTeX: imhof2021 | ID matriz: 87
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Wallimann, H.
+AU  - Imhof, D.
+AU  - Huber, M.
+TI  - A Machine Learning Approach for Flagging Incomplete Bid-Rigging Cartels
+PY  - 2023
+JO  - Computational Economics
+VL  - 62
+SP  - 1669
+EP  - 1720
+DO  - 10.1007/s10614-022-10315-w
+UR  - https://doi.org/10.1007/s10614-022-10315-w
+N1  - Estudio incluido (RSL) | clave BibTeX: wallimann2023 | ID matriz: 88
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Fazekas, M.
+AU  - Tóth, B.
+AU  - Wachs, J.
+AU  - Abdou, A.
+TI  - Public procurement cartels: A large-sample testing of screens using machine learning
+PY  - 2026
+JO  - International Journal of Industrial Organization
+VL  - 104
+SP  - 103228
+DO  - 10.1016/j.ijindorg.2025.103228
+UR  - https://doi.org/10.1016/j.ijindorg.2025.103228
+N1  - Estudio incluido (RSL) | clave BibTeX: fazekas2026a | ID matriz: 89
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Huber, M.
+AU  - Imhof, D.
+TI  - Flagging cartel participants with deep learning based on convolutional neural networks
+PY  - 2023
+JO  - International Journal of Industrial Organization
+VL  - 89
+SP  - 102946
+DO  - 10.1016/j.ijindorg.2023.102946
+UR  - https://doi.org/10.1016/j.ijindorg.2023.102946
+N1  - Estudio incluido (RSL) | clave BibTeX: huber2023 | ID matriz: 90
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Potin, L.
+AU  - Labatut, V.
+AU  - Morand, P.-H.
+AU  - Largeron, C.
+TI  - FOPPA: an open database of French public procurement award notices from 2010–2020
+PY  - 2023
+JO  - Scientific Data
+VL  - 10
+SP  - 303
+DO  - 10.1038/s41597-023-02213-z
+UR  - https://doi.org/10.1038/s41597-023-02213-z
+N1  - Estudio incluido (RSL) | clave BibTeX: potin2023b | ID matriz: 91
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Fazekas, M.
+AU  - Wachs, J.
+TI  - Corruption and the Network Structure of Public Contracting Markets across Government Change
+PY  - 2020
+JO  - Politics and Governance
+VL  - 8
+IS  - 2
+SP  - 153
+EP  - 166
+DO  - 10.17645/pag.v8i2.2707
+UR  - https://doi.org/10.17645/pag.v8i2.2707
+N1  - Estudio incluido (RSL) | clave BibTeX: fazekas2020b | ID matriz: 101
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Imhof, D.
+AU  - Karagök, Y.
+AU  - Rutz, S.
+TI  - Screening for bid rigging—does it work?
+PY  - 2018
+JO  - Journal of Competition Law & Economics
+VL  - 14
+IS  - 2
+SP  - 235
+EP  - 261
+DO  - 10.1093/joclec/nhy006
+UR  - https://doi.org/10.1093/joclec/nhy006
+N1  - Estudio incluido (RSL) | clave BibTeX: imhof2018 | ID matriz: 108
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Schneider dos Santos, E.
+AU  - Castro, M.
+AU  - Carvalho, J. T.
+TI  - Improving Public Procurement Collusion Detection With Graph-based Machine Learning Methodologies
+PY  - 2025
+T2  - Anais da Escola Regional de Aprendizado de Máquina e Inteligência Artificial da Região Sul (ERAMIA-RS 2025)
+DO  - 10.5753/eramiars.2025.16657
+UR  - https://doi.org/10.5753/eramiars.2025.16657
+N1  - Estudio incluido (RSL) | clave BibTeX: schneider2025a | ID matriz: 113
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Felizzola, H.
+AU  - Gomez, C.
+AU  - Arrieta, N.
+AU  - Jerez, V.
+AU  - Erazo, Y.
+AU  - Camacho, G.
+TI  - Enhancing transparency in public procurement: A data-driven analytics approach
+PY  - 2024
+JO  - Information Systems
+VL  - 125
+SP  - 102430
+DO  - 10.1016/j.is.2024.102430
+UR  - https://doi.org/10.1016/j.is.2024.102430
+N1  - Estudio incluido (RSL) | clave BibTeX: felizzola2024 | ID matriz: 143
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Wachs, J.
+AU  - Kertész, J.
+TI  - A network approach to cartel detection in public auction markets
+PY  - 2019
+JO  - Scientific Reports
+VL  - 9
+SP  - 10818
+DO  - 10.1038/s41598-019-47198-1
+UR  - https://doi.org/10.1038/s41598-019-47198-1
+N1  - Estudio incluido (RSL) | clave BibTeX: wachs2019 | ID matriz: 190
+KW  - RSL incluido
+ER  - 
+
+TY  - CONF
+AU  - Foremny, A.
+AU  - Anysz, H.
+TI  - The collusion detection in public procurements – selected methods applied for the road construction industry in Poland
+PY  - 2018
+T2  - MATEC Web of Conferences
+VL  - 219
+SP  - 04002
+DO  - 10.1051/matecconf/201821904002
+UR  - https://doi.org/10.1051/matecconf/201821904002
+N1  - Estudio incluido (RSL) | clave BibTeX: foremny2018 | ID matriz: 218
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Rodríguez Saavedra, M. O.
+AU  - Almanza Cabe, R. B.
+AU  - Arguedas Catasi, R. W.
+TI  - Explainable Prediction of Supplier Sanction Risk in Public Procurement: Comparing Random Forest and XGBoost under Forward Temporal Validation
+PY  - 2026
+JO  - Babylonian Journal of Machine Learning
+SP  - 258
+EP  - 273
+DO  - 10.58496/bjml/2026/016
+UR  - https://doi.org/10.58496/bjml/2026/016
+N1  - Estudio incluido (RSL) | clave BibTeX: rodriguez2026 | ID matriz: 233
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Bușu, M.
+AU  - Bușu, C.
+TI  - Detecting Bid-Rigging in Public Procurement. A Cluster Analysis Approach
+PY  - 2021
+JO  - Administrative Sciences
+VL  - 11
+IS  - 1
+SP  - 13
+DO  - 10.3390/admsci11010013
+UR  - https://doi.org/10.3390/admsci11010013
+N1  - Estudio incluido (RSL) | clave BibTeX: busu2021 | ID matriz: 235
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Lundberg, J.
+TI  - Cartel detection in public procurement – Evaluation of five econometric methods
+PY  - 2026
+JO  - Journal of Public Procurement
+VL  - 26
+IS  - 1
+SP  - 1
+EP  - 29
+DO  - 10.1108/jopp-03-2024-0028
+UR  - https://doi.org/10.1108/jopp-03-2024-0028
+N1  - Estudio incluido (RSL) | clave BibTeX: lundberg2026 | ID matriz: 252
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Fazekas, M.
+AU  - Veljanov, Z.
+AU  - Abdou, A.
+TI  - Public Procurement's Long COVID: Emergency Responses and Shifting Corruption Risks in Europe
+PY  - 2026
+JO  - Regulation & Governance
+VL  - 21
+IS  - 1
+SP  - e70177
+DO  - 10.1111/rego.70177
+UR  - https://doi.org/10.1111/rego.70177
+N1  - Estudio incluido (RSL) | clave BibTeX: fazekas2026b | ID matriz: 321
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Zatonatska, T.
+AU  - Dluhopolskyi, O.
+AU  - Artiushenko, O.
+AU  - Lopes, I. C.
+AU  - Ignatyuk, A.
+AU  - Liubkina, O.
+TI  - Comparative Analysis of Ensemble Machine Learning Models for Risk-Oriented Monitoring of Military Procurement
+PY  - 2026
+JO  - Journal of Risk and Financial Management
+VL  - 19
+IS  - 3
+SP  - 170
+DO  - 10.3390/jrfm19030170
+UR  - https://doi.org/10.3390/jrfm19030170
+N1  - Estudio incluido (RSL) | clave BibTeX: zatonatska2026 | ID matriz: 381
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Carbone, C.
+AU  - Calderoni, F.
+AU  - Jofre, M.
+TI  - Bid-rigging in public procurement: Cartel strategies and bidding patterns
+PY  - 2024
+JO  - Crime, Law and Social Change
+VL  - 82
+SP  - 249
+EP  - 281
+DO  - 10.1007/s10611-024-10142-0
+UR  - https://doi.org/10.1007/s10611-024-10142-0
+N1  - Estudio incluido (RSL) | clave BibTeX: carbone2024 | ID matriz: 382
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Chávez Herrera, M. A.
+AU  - Camero Berrones, R. G.
+TI  - Detección de indicios de riesgo en contrataciones municipales mediante analítica de datos: un enfoque exploratorio
+PY  - 2026
+JO  - Revista de Investigación Multidisciplinaria Iberoamericana
+IS  - 3
+DO  - 10.69850/rimi.vi3.297
+UR  - https://doi.org/10.69850/rimi.vi3.297
+N1  - Estudio incluido (RSL) | clave BibTeX: chavez2026 | ID matriz: C01
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Medina-Hernández, M.
+AU  - Kertész, J.
+AU  - Fazekas, M.
+TI  - Learning from sanctioned government suppliers: a machine learning and network science approach to detecting fraud and corruption in Mexico
+PY  - 2026
+JO  - Scientific Reports
+VL  - 16
+SP  - 22382
+DO  - 10.1038/s41598-026-48873-w
+UR  - https://doi.org/10.1038/s41598-026-48873-w
+N1  - Estudio incluido (RSL) | clave BibTeX: medinahernandez2026 | ID matriz: C06
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Sampaio, I. G. B.
+AU  - Andrade, E. de O.
+AU  - Fontes, S. de S. B.
+AU  - Bernardini, F. C.
+AU  - Viterbo, J.
+TI  - Trustworthy AI in public administration: The PRO-Trust pipeline for ethical fraud detection in public procurement
+PY  - 2026
+JO  - Government Information Quarterly
+VL  - 43
+SP  - 102157
+DO  - 10.1016/j.giq.2026.102157
+UR  - https://doi.org/10.1016/j.giq.2026.102157
+N1  - Estudio incluido (RSL) | clave BibTeX: sampaio2026 | ID matriz: C08
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Cifuentes-Perdomo, A. F.
+AU  - Rodado-Grijalba, C. A.
+AU  - Vargas-Hernández, M. A.
+AU  - Aguilera-Pua, L.
+AU  - Villamil-Cañas, R. M.
+AU  - Restrepo-Carmona, J. A.
+AU  - Fletscher, L. A.
+AU  - García, H. F.
+TI  - Towards Intelligent Fiscal Auditing: Integrating Network Analytics and Predictive Systems for Proactive Risk Detection
+PY  - 2026
+JO  - Applied System Innovation
+VL  - 9
+IS  - 6
+SP  - 111
+DO  - 10.3390/asi9060111
+UR  - https://doi.org/10.3390/asi9060111
+N1  - Estudio incluido (RSL) | clave BibTeX: cifuentesperdomo2026 | ID matriz: C09
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Fazekas, M.
+AU  - Tóth, B.
+AU  - Abdou, A.
+AU  - Al-Shaibani, A.
+TI  - Global Contract-level Public Procurement Dataset
+PY  - 2024
+JO  - Data in Brief
+VL  - 54
+SP  - 110412
+DO  - 10.1016/j.dib.2024.110412
+UR  - https://doi.org/10.1016/j.dib.2024.110412
+N1  - Estudio incluido (RSL) | clave BibTeX: fazekas2024 | ID matriz: C10
+KW  - RSL incluido
+ER  - 
+
+TY  - JOUR
+AU  - Page, M. J.
+AU  - McKenzie, J. E.
+AU  - Bossuyt, P. M.
+AU  - Boutron, I.
+AU  - Hoffmann, T. C.
+AU  - Mulrow, C. D.
+AU  - Shamseer, L.
+AU  - Tetzlaff, J. M.
+AU  - Akl, E. A.
+AU  - Brennan, S. E.
+AU  - Chou, R.
+AU  - Glanville, J.
+AU  - Grimshaw, J. M.
+AU  - Hróbjartsson, A.
+AU  - Lalu, M. M.
+AU  - Li, T.
+AU  - Loder, E. W.
+AU  - Mayo-Wilson, E.
+AU  - McDonald, S.
+AU  - McGuinness, L. A.
+AU  - Stewart, L. A.
+AU  - Thomas, J.
+AU  - Tricco, A. C.
+AU  - Welch, V. A.
+AU  - Whiting, P.
+AU  - Moher, D.
+TI  - The PRISMA 2020 statement: An updated guideline for reporting systematic reviews
+PY  - 2021
+JO  - BMJ
+VL  - 372
+SP  - n71
+DO  - 10.1136/bmj.n71
+UR  - https://doi.org/10.1136/bmj.n71
+N1  - Metodológica | clave BibTeX: page2021 | ID matriz: M1
+ER  - 
+
+TY  - CONF
+AU  - Lundberg, S. M.
+AU  - Lee, S.-I.
+TI  - A unified approach to interpreting model predictions
+PY  - 2017
+T2  - Advances in Neural Information Processing Systems 30 (NeurIPS 2017)
+VL  - 30
+SP  - 4765
+EP  - 4774
+UR  - https://papers.nips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html
+N1  - Teórica (tesis) | clave BibTeX: lundberg2017 | ID matriz: T1
+ER  - 
+
+TY  - CHAP
+AU  - Mungiu-Pippidi, A.
+AU  - Fazekas, M.
+TI  - How to define and measure corruption
+PY  - 2020
+T2  - A research agenda for studies of corruption
+SP  - 7
+EP  - 26
+DO  - 10.4337/9781789905007.00008
+UR  - https://doi.org/10.4337/9781789905007.00008
+N1  - Teórica (tesis) | clave BibTeX: mungiupippidi2020 | ID matriz: T2
+ER  - 
+
+TY  - JOUR
+AU  - Elsayed, A.
+AU  - Wu, Y.
+AU  - Yawney, J.
+AU  - Gadsden, S. A.
+TI  - Explainable artificial intelligence: An expanded taxonomy by mechanism and interpretability perspectives
+PY  - 2026
+JO  - Intelligent Systems with Applications
+VL  - 31
+SP  - 200709
+DO  - 10.1016/j.iswa.2026.200709
+UR  - https://doi.org/10.1016/j.iswa.2026.200709
+N1  - Teórica (tesis) | clave BibTeX: elsayed2026 | ID matriz: T3
+ER  - 
+
+TY  - JOUR
+AU  - Lyra, M. S.
+AU  - Damásio, B.
+AU  - Pinheiro, F. L.
+AU  - Bacao, F.
+TI  - Fraud, corruption, and collusion in public procurement activities, a systematic literature review on data-driven methods
+PY  - 2022
+JO  - Applied Network Science
+VL  - 7
+SP  - 83
+DO  - 10.1007/s41109-022-00523-6
+UR  - https://doi.org/10.1007/s41109-022-00523-6
+N1  - Revisión previa (contexto) | clave BibTeX: lyra2022 | ID matriz: T4
+ER  - 
+
+TY  - JOUR
+AU  - Schneider dos Santos, E.
+AU  - Machado dos Santos, M.
+AU  - Castro, M.
+AU  - Tyska Carvalho, J.
+TI  - Detection of fraud in public procurement using data-driven methods: A systematic mapping study
+PY  - 2025
+JO  - EPJ Data Science
+VL  - 14
+IS  - 1
+SP  - 52
+DO  - 10.1140/epjds/s13688-025-00569-3
+UR  - https://doi.org/10.1140/epjds/s13688-025-00569-3
+N1  - Revisión previa (contexto) | clave BibTeX: schneider2025b | ID matriz: T5
+ER  - 
+
+TY  - CONF
+AU  - Cirqueira, D.
+AU  - Helfert, M.
+AU  - Bezbradica, M.
+TI  - Towards design principles for user-centric explainable AI in fraud detection
+PY  - 2021
+T2  - Artificial Intelligence in HCI (HCII 2021), Lecture Notes in Computer Science
+VL  - 12797
+SP  - 21
+EP  - 40
+DO  - 10.1007/978-3-030-77772-2_2
+UR  - https://doi.org/10.1007/978-3-030-77772-2_2
+N1  - Contexto (tesis; excluido del corpus E4) | clave BibTeX: cirqueira2021 | ID matriz: 56
+ER  - 
+
+TY  - JOUR
+AU  - Condori Quispe, G. A.
+AU  - Liu Menéndez, Y. L.
+TI  - Importancia del portal Seace en la transparencia y el acceso a la información en las contrataciones públicas en el Perú
+PY  - 2024
+JO  - Opinión Jurídica
+VL  - 23
+IS  - 50
+SP  - 1
+EP  - 18
+DO  - 10.22395/ojum.v23n50a36
+UR  - https://doi.org/10.22395/ojum.v23n50a36
+N1  - Contexto (tesis; excluido del corpus E3) | clave BibTeX: condori2024 | ID matriz: 264
+ER  - 
+
+TY  - JOUR
+AU  - Gnaldi, M.
+AU  - Del Sarto, S.
+TI  - Measuring corruption risk in public procurement over emergency periods
+PY  - 2024
+JO  - Social Indicators Research
+VL  - 172
+SP  - 859
+EP  - 877
+DO  - 10.1007/s11205-024-03331-w
+UR  - https://doi.org/10.1007/s11205-024-03331-w
+N1  - Teórica (tesis; excluido del corpus E3) | clave BibTeX: gnaldi2024 | ID matriz: 67
+ER  - 
